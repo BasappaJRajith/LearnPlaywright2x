@@ -1,3 +1,3 @@
-console.log(process.platform);
-//console.log(process.arch);
-//console.log(process.version);
+console.log(process.platform); //Output is win32
+console.log(process.arch); //Output x64
+console.log(process.version);  // 
