@@ -6,4 +6,3 @@ if (c == 10) {
 }
 
 const url = "https://www.youtube.com/";
-const url = "https://www.amazon.jobs/";
