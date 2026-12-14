@@ -12,4 +12,8 @@ let a = 5;
 console.log(a++ + ++a - --a + a-- + ++a);
 console.log(a);
 
-// A = 6 c 
+// A = 5 a=6
+//B = 7
+//c = 6
+//d = 6 a=5
+//e = 6  //5+7+6+6+6

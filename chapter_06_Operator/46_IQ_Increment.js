@@ -7,3 +7,5 @@ let ds = 43;
 let resultds = ds++;
 console.log(resultds);
 console.log(ds);
+
+
