@@ -1,6 +1,6 @@
 # Chapter 10 - Loops
 
-JavaScript loop practice examples, including `for`, `while`, `do...while`, and loop interview questions.
+JavaScript loop practice examples, including `for`, `while`, `do...while`, loop interview questions, and small coding tasks.
 
 ## Files
 
@@ -16,7 +16,8 @@ JavaScript loop practice examples, including `for`, `while`, `do...while`, and l
 - `80_IQ.js` - Loop interview question.
 - `81_IQ.js` - Loop interview question (`continue`).
 - `82_IQ.js` - Loop interview question (`while` vs `do...while`).
-- `83_Task.js` - Loop task starter (currently empty).
+- `83_Triangle_Classifier.js` - Task: classify a triangle as equilateral, isosceles, or scalene.
+- `84_FizzeBuzz.js` - Task: print Fizz/Buzz/FizzBuzz for numbers 1 to 100.
 
 ## How to run
 

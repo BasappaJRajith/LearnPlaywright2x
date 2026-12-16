@@ -1,0 +1,13 @@
+let num = 32;
+
+for (let i = 1; 100 >= i; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+        console.log("FuzzBuzz");
+    } else if (i % 3 === 0) {
+        console.log("Fuzz");
+    } else if (i % 5 === 0) {
+        console.log("Buzz");
+    } else {
+        console.log(i);
+    }
+}
