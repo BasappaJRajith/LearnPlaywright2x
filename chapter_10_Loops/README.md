@@ -16,11 +16,12 @@ JavaScript loop practice examples, including `for`, `while`, `do...while`, and l
 - `80_IQ.js` - Loop interview question.
 - `81_IQ.js` - Loop interview question (`continue`).
 - `82_IQ.js` - Loop interview question (`while` vs `do...while`).
+- `83_Task.js` - Loop task starter (currently empty).
 
 ## How to run
 
 ```bash
-node Chapter_10_Loops/71_For_Loop.js
+node chapter_10_Loops/71_For_Loop.js
 ```
 
 Run any file by replacing the filename in the command above.

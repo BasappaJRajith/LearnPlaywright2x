@@ -13,7 +13,7 @@ This repository contains JavaScript practice files organized by chapter. The exa
 - `chapter_07_if_else/` - Conditional statements
 - `chapter_08_Switch_Statement/` - Switch statement examples
 - `chapter_09_User_Input/` - User input examples (browser/Node.js)
-- `Chapter_10_Loops/` - Loop examples and interview questions
+- `chapter_10_Loops/` - Loop examples and interview questions
 
 ## How to run
 
