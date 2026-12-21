@@ -18,6 +18,7 @@ JavaScript loop practice examples, including `for`, `while`, `do...while`, loop 
 - `82_IQ.js` - Loop interview question (`while` vs `do...while`).
 - `83_Triangle_Classifier.js` - Task: classify a triangle as equilateral, isosceles, or scalene.
 - `84_FizzeBuzz.js` - Task: print Fizz/Buzz/FizzBuzz for numbers 1 to 100.
+- `Ebill.js` - Task: calculate electricity bill amount based on unit slabs.
 
 ## How to run
 
