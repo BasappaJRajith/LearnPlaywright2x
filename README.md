@@ -14,7 +14,7 @@ This repository contains JavaScript practice files organized by chapter. The exa
 - `chapter_08_Switch_Statement/` - Switch statement examples
 - `chapter_09_User_Input/` - User input examples (browser/Node.js)
 - `chapter_10_Loops/` - Loop examples and interview questions
-- `chapter_11_Array/` - Array basics, methods, iteration, and practice problems
+- `chapter_11_Array/` - Array basics, methods, iteration, practice problems, and `Arrays/` exercises
 
 ## How to run
 
